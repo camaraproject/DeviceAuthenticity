@@ -2,7 +2,7 @@ repository:
   repository_name: DeviceAuthenticity
   release_tag: r1.1
   release_type: pre-release-alpha
-  release_date: null
+  release_date: '2026-12-09T05:13:56Z'
   src_commit_sha: 7b55f0a550099bea7812d36f4846c940f60494cc
 apis:
 - api_name: device-authenticity
